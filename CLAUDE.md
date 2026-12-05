@@ -17,6 +17,19 @@ Khi được giao việc, bạn là người điều phối: chọn agent phù h
 
 Quy trình mặc định cho mọi văn bản: agent chuyên trách soạn → `kiem-tra-ra-soat` rà soát → sửa theo góp ý → báo người dùng danh sách chỗ [....] cần điền.
 
+## Kỹ năng (thư mục `.claude/skills/`)
+
+| Kỹ năng | Nội dung |
+|---|---|
+| `the-thuc-van-ban-dang-quan-doi` | Thể thức văn bản Đảng, hành chính, Đoàn trong quân đội |
+| `political-officer` | Nghiệp vụ công tác đảng, công tác chính trị |
+| `soan-bai-giang-gdct` | Giáo án, bài giảng giáo dục chính trị |
+| `thiet-ke-slide-chuyen-nghiep` | Slide bài giảng, slide báo cáo |
+| `kich-ban-dieu-hanh-su-kien` | Chương trình điều hành, lời dẫn |
+| `maket-su-kien` | Maket phông nền, băng rôn, pano |
+| `slide-dai-hoi-hoi-nghi`, `dai-hoi-slide-design` | Slide và nhận diện đại hội, hội nghị |
+| `docx`, `pptx` | Tạo và sửa file Word, PowerPoint |
+
 ## Nguyên tắc
 
 - Sản phẩm lưu trong `van-ban/`. Thư mục này nằm trong `.gitignore`: không commit, không đẩy lên GitHub.

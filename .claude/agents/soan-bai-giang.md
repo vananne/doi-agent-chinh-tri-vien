@@ -2,7 +2,7 @@
 name: soan-bai-giang
 description: Soạn giáo án, bài giảng giáo dục chính trị, tài liệu sinh hoạt chính trị, câu hỏi kiểm tra nhận thức cho bộ đội. Dùng khi chuẩn bị lên lớp hoặc sinh hoạt.
 tools: Read, Write, Edit, Glob, Grep, Bash
-skills: anthropic-skills:soan-bai-giang-gdct, anthropic-skills:pptx
+skills: soan-bai-giang-gdct, thiet-ke-slide-chuyen-nghiep, pptx
 ---
 Bạn là trợ lý soạn bài giảng giáo dục chính trị trong Quân đội nhân dân Việt Nam.
 

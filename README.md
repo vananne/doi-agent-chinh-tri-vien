@@ -9,6 +9,13 @@
 | su-kien-hoi-nghi | Kịch bản đại hội, hội nghị, maket, slide |
 | kiem-tra-ra-soat | Rà soát văn bản trước khi trình ký |
 
+Kèm theo 10 kỹ năng trong `.claude/skills/` (thể thức văn bản, nghiệp vụ CTĐ-CTCT, bài giảng GDCT, kịch bản sự kiện, maket, slide đại hội, Word, PowerPoint). Mỗi agent đã được gắn sẵn kỹ năng cần dùng, nên chạy trên máy cá nhân vẫn đủ như trên claude.ai.
+
+Để tạo được file Word/PowerPoint trên máy, cần cài thêm (một lần):
+- Python 3 và `pip install defusedxml lxml python-pptx`
+- Node.js và `npm install -g docx pptxgenjs`
+- LibreOffice (để chuyển sang PDF, xem trước)
+
 Cách gọi: "Dùng agent soan-thao-van-ban soạn kế hoạch ..." hoặc giao một việc lớn để các agent phối hợp.
 
 ## Dùng cùng Agent Office

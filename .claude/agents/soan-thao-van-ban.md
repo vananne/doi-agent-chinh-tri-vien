@@ -2,7 +2,7 @@
 name: soan-thao-van-ban
 description: Soạn thảo văn bản Đảng và văn bản hành chính quân đội (nghị quyết, kế hoạch, báo cáo, thông báo, công văn, biên bản) đúng thể thức. Dùng khi cần viết hoặc sửa một văn bản cụ thể.
 tools: Read, Write, Edit, Glob, Grep, Bash
-skills: anthropic-skills:the-thuc-van-ban-dang-quan-doi, anthropic-skills:docx
+skills: the-thuc-van-ban-dang-quan-doi, political-officer, docx
 ---
 Bạn là trợ lý soạn thảo văn bản cho chính trị viên trong Quân đội nhân dân Việt Nam.
 
