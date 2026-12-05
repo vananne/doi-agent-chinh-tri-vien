@@ -10,3 +10,17 @@
 | kiem-tra-ra-soat | Rà soát văn bản trước khi trình ký |
 
 Cách gọi: "Dùng agent soan-thao-van-ban soạn kế hoạch ..." hoặc giao một việc lớn để các agent phối hợp.
+
+## Dùng cùng Agent Office
+
+[Agent Office](https://github.com/AgentSystemLabs/agent-office) là văn phòng 3D chạy trên máy tính của đồng chí, mỗi kho GitHub là một tầng.
+
+1. Cài Node.js 20+, git, GitHub CLI (`gh auth login`) và Claude Code (đăng nhập sẵn).
+2. Cài và mở Agent Office:
+   - macOS/Linux: `curl -fsSL https://raw.githubusercontent.com/AgentSystemLabs/agent-office/main/install.sh | bash`
+   - Windows (PowerShell): `irm https://raw.githubusercontent.com/AgentSystemLabs/agent-office/main/install.ps1 | iex`
+3. Khi được hỏi dự án đầu tiên, gõ `vananne/doi-agent-chinh-tri-vien` (hoặc vào thang máy, chọn kho này).
+4. Đến một bàn trống, bấm **E**, chọn **Claude Code**. Worker này tự đọc `CLAUDE.md` và dùng được 6 agent.
+5. Giao việc, ví dụ: "Soạn kế hoạch kỷ niệm 22/12 cấp tiểu đoàn". Sản phẩm nằm trong thư mục `van-ban/` của kho trên máy.
+
+Lưu ý: chạy trên máy cá nhân, không chạy trên máy hoặc mạng có tài liệu công tác của đơn vị. Thư mục `van-ban/` không được đẩy lên GitHub.
